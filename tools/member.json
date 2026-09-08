@@ -409,6 +409,13 @@
                 "level":0,
                 "limitation":2,
                 "end_date":"08/16/2025"
+            },
+            {
+                "index":58,
+                "name":"愛做夢的貓",
+                "level":0,
+                "limitation":2,
+                "end_date":"04/08/2125"
             }
         ],
     "version":"1.0.9beta"
