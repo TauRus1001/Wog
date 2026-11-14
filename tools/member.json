@@ -416,6 +416,13 @@
                 "level":0,
                 "limitation":2,
                 "end_date":"04/08/2125"
+            },
+            {
+                "index":59,
+                "name":"八兩金",
+                "level":0,
+                "limitation":2,
+                "end_date":"04/08/2125"
             }
         ],
     "version":"1.0.9beta"
